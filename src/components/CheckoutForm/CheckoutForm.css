@@ -1,0 +1,152 @@
+.checkout-container {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.checkout-title {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.checkout-summary {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.checkout-summary h3 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.checkout-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  color: #7f8c8d;
+}
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+  color: #27ae60;
+}
+
+.checkout-form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.checkout-form h3 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.checkout-submit {
+  width: 100%;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.checkout-submit:hover:not(:disabled) {
+  background-color: #229954;
+}
+
+.checkout-submit:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.checkout-success {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+}
+
+.order-id {
+  font-size: 28px;
+  font-weight: bold;
+  color: #27ae60;
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  word-break: break-all;
+}
+
+.redirect-message {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-top: 20px;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .checkout-title {
+    font-size: 24px;
+  }
+
+  .checkout-summary,
+  .checkout-form {
+    padding: 20px;
+  }
+
+  .checkout-total {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,54 @@
+.item-count {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.item-count-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.item-count-button {
+  background-color: #ecf0f1;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.item-count-button:hover:not(:disabled) {
+  background-color: #3498db;
+  color: white;
+}
+
+.item-count-value {
+  font-size: 24px;
+  font-weight: bold;
+  min-width: 40px;
+  text-align: center;
+}
+
+.item-count-add {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.item-count-add:hover:not(:disabled) {
+  background-color: #229954;
+}
+
+.item-count-add:disabled {
+  background-color: #95a5a6;
+}
